@@ -1,0 +1,32 @@
+[
+  {
+    "carrier": "Liberty Mutual",
+    "status": "SUCCESS",
+    "premium": "$1,361.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Nationwide",
+    "status": "SUCCESS",
+    "premium": "$2,380.44",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Travelers",
+    "status": "SUCCESS",
+    "premium": "$1,342.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Universal Property",
+    "status": "SUCCESS",
+    "premium": "$1,279.48",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Stillwater",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "SMF1067 : Based on the risk characteristics that were provided, underwriting approval is required. Please send the request to underwriting@stillwater.com(-1)"
+  }
+]

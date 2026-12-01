@@ -1,0 +1,38 @@
+[
+  {
+    "carrierName": "Liberty Mutual",
+    "price": "$1,032.00",
+    "dwelling": "$150,000.00",
+    "personalProperty": "$75,000.00",
+    "lossOfUse": "$30,000.00",
+    "liability": "$300,000.00",
+    "waterBackup": "$5,000.00",
+    "enhancedPackage": "Sliver",
+    "idTheft": "No",
+    "buriedUtility": "No"
+  },
+  {
+    "carrierName": "Foremost Agent360",
+    "price": "$1,283.00",
+    "dwelling": "$150,000.00",
+    "personalProperty": "$75,000.00",
+    "lossOfUse": "$30,000.00",
+    "liability": "$300,000.00",
+    "waterBackup": "$5,000.00",
+    "enhancedPackage": "Sliver",
+    "idTheft": "No",
+    "buriedUtility": "No"
+  },
+  {
+    "carrierName": "Travelers",
+    "price": "$630.00",
+    "dwelling": "$150,000.00",
+    "personalProperty": "$75,000.00",
+    "lossOfUse": "$30,000.00",
+    "liability": "$300,000.00",
+    "waterBackup": "$5,000.00",
+    "enhancedPackage": "Sliver",
+    "idTheft": "No",
+    "buriedUtility": "No"
+  }
+]

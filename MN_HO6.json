@@ -1,0 +1,32 @@
+[
+  {
+    "carrier": "Liberty Mutual",
+    "status": "SUCCESS",
+    "premium": "$879.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Travelers",
+    "status": "SUCCESS",
+    "premium": "$629.06",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Universal Property",
+    "status": "SUCCESS",
+    "premium": "$744.97",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Nationwide",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "Message1 PLT Error. (a435f267aba3) Nationwide did not return a quote. Msg No. UP332.01 (a435f267aba3) The company did not return a premium for this quote. (a435f267aba3)"
+  },
+  {
+    "carrier": "Stillwater",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "FNI0124 : We are not currently accepting business in this area. We apologize for any inconvenience.(-1)"
+  }
+]

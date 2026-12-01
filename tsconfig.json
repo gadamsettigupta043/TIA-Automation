@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "lib": ["ES2022"],
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "types": ["node"]
+  },
+  "include": ["Pages/**/*.ts", "tests/**/*.ts", "test_data/**/*.ts", "utils/**/*.ts"],
+  "exclude": ["node_modules", "test-results", "playwright-report"]
+}

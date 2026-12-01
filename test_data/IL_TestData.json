@@ -1,0 +1,82 @@
+{
+  "applicant": {
+    "firstName": "Paccore",
+    "lastName": "IL HOthree test",
+
+    "firstName2": "Paccore",
+    "lastName2": "IL HOfour test",
+
+    "firstName3": "Paccore",
+    "lastName3": "IL HOsix test"
+  },
+
+  "property": {
+    "address": "653 N Kingsbury St, Chicago, IL 60654, USA",
+    "squareFeet": "1500",
+    "currentMarketValue": "300000",
+    "presentAddress": "653 N Kingsbury St, Chicago, IL 60654, USA",
+    "roofAge": "1–5 years ago",
+    "noOfStories": "2",
+    "noOfBathrooms": "3",
+    "hasGarage": "None",
+
+    "address2": "220 E Crescent Ave, Elmhurst IL 60126",
+    "squareFeet2": "1500",
+    "currentMarketValue2": "300000",
+    "presentAddress2": "220 E Crescent Ave, Elmhurst IL 60126",
+    "roofAge2": "1–5 years ago",
+    "noOfStories2": "2",
+    "noOfBathrooms2": "3",
+    "hasGarage2": "None",
+
+    "address3": "653 N Kingsburt St, Apt 1103, Chicago IL 60654",
+    "squareFeet3": "1500",
+    "currentMarketValue3": "300000",
+    "presentAddress3": "653 N Kingsburt St, Apt 1103, Chicago IL 60654",
+    "roofAge3": "1–5 years ago",
+    "noOfStories3": "2",
+    "noOfBathrooms3": "3",
+    "hasGarage3": "None"
+  },
+
+  "customer": {
+    "email": "nagateja.m@paccore.com",
+    "phone": "9214891234",
+    "dateOfBirth": "01011998",
+    "gender": "Male",
+    "maritalStatus": "Single",
+
+    "email2": "testing@gmail.com",
+    "phone2": "9214891234",
+    "dateOfBirth2": "01011998",
+    "gender2": "Male",
+    "maritalStatus2": "Single",
+
+    "email3": "testing@gmail.com",
+    "phone3": "9214891234",
+    "dateOfBirth3": "01011998",
+    "gender3": "Male",
+    "maritalStatus3": "Single"
+  },
+
+  "Turborator": {
+    "username": "CalebAtchisonLive",
+    "password": "TheInsuranceAgency2026!",
+    "Indurstry": "Insurance",
+    "Education": "Masters Degree",
+    "Occupation": "Analyst",
+    "PriorInsurance": "ACUITY",
+    "County": "Cook",
+    "City": "Chicago",
+
+    "County2": "DuPage",
+    "City2": "Elmhurst",
+    "Region": "Midwest",
+
+    "County3": "Cook",
+    "City3": "Chicago"
+
+
+  }
+  
+}

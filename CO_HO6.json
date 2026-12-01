@@ -1,0 +1,38 @@
+[
+  {
+    "carrier": "Foremost Agent360",
+    "status": "SUCCESS",
+    "premium": "$1,283.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Liberty Mutual",
+    "status": "SUCCESS",
+    "premium": "$1,032.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Travelers",
+    "status": "SUCCESS",
+    "premium": "$630.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "ASI Progressive",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "PreviousAddress: Input Required when you have been at your current address less than 2 years.(24360f308a69) PreviousCity: Input Required when you have been at your current address less than 2 years.(24360f308a69) PreviousState: Input Required when you have been at your current address less than 2 years.(24360f308a69) PreviousZipCode: Input Required when you have been at your current address less than 2 years.(24360f308a69)"
+  },
+  {
+    "carrier": "Nationwide",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "Message1 PLT Error. (be9aeae7e2cd) Nationwide did not return a quote. Msg No. UP332.01 (be9aeae7e2cd) The company did not return a premium for this quote. (be9aeae7e2cd)"
+  },
+  {
+    "carrier": "Stillwater",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "FNI0233 : User ID (~000693286) is either not valid or is not currently eligible to quote this product. If user id is valid agent should contact RSM.(-1)"
+  }
+]

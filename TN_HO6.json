@@ -1,0 +1,26 @@
+[
+  {
+    "carrier": "Liberty Mutual",
+    "status": "SUCCESS",
+    "premium": "$1,576.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Nationwide",
+    "status": "SUCCESS",
+    "premium": "$1,020.19",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Travelers",
+    "status": "SUCCESS",
+    "premium": "$1,839.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Stillwater",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "FNI0124 : We are not currently accepting business in this area. We apologize for any inconvenience.(-1)"
+  }
+]

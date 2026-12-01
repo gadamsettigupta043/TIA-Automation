@@ -1,0 +1,38 @@
+[
+  {
+    "carrier": "Foremost Agent360",
+    "status": "SUCCESS",
+    "premium": "$292.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Liberty Mutual",
+    "status": "SUCCESS",
+    "premium": "$213.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Stillwater",
+    "status": "SUCCESS",
+    "premium": "$178.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Travelers",
+    "status": "SUCCESS",
+    "premium": "$373.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "ASI Progressive",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "Renters policies are not offered by this company"
+  },
+  {
+    "carrier": "Nationwide",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "Message1 PLT Error. (5a22084469c8) Nationwide did not return a quote. Msg No. P1034.01 (5a22084469c8) The company did not return a premium for this quote. (5a22084469c8)"
+  }
+]

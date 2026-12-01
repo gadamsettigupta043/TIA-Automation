@@ -1,0 +1,38 @@
+[
+  {
+    "carrier": "Liberty Mutual",
+    "status": "SUCCESS",
+    "premium": "$333.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Mutual of Enumclaw Member's Best",
+    "status": "SUCCESS",
+    "premium": "$150.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Mutual of Enumclaw Traditional",
+    "status": "SUCCESS",
+    "premium": "$157.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Nationwide",
+    "status": "SUCCESS",
+    "premium": "$325.99",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Travelers",
+    "status": "SUCCESS",
+    "premium": "$153.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Stillwater",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "FNI0167 : The risk is ineligible. Our records indicate distance to brush/forest/landslide is less than allowable per underwriting guidelines.(-1)"
+  }
+]

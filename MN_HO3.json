@@ -1,0 +1,32 @@
+[
+  {
+    "carrier": "Liberty Mutual",
+    "status": "SUCCESS",
+    "premium": "$2,389.43",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Nationwide",
+    "status": "SUCCESS",
+    "premium": "$3,660.64",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Travelers",
+    "status": "SUCCESS",
+    "premium": "$4,466.85",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Universal Property",
+    "status": "SUCCESS",
+    "premium": "$2,509.63",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Stillwater",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "FNI0233 : User ID (~000693286) is either not valid or is not currently eligible to quote this product. If user id is valid agent should contact RSM.(-1)"
+  }
+]

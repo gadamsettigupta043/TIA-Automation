@@ -1,0 +1,44 @@
+[
+  {
+    "carrier": "Cabrillo Coastal US Coastal",
+    "status": "SUCCESS",
+    "premium": "$854.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Foremost Agent360",
+    "status": "SUCCESS",
+    "premium": "$798.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Liberty Mutual",
+    "status": "SUCCESS",
+    "premium": "$1,544.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "SageSure",
+    "status": "SUCCESS",
+    "premium": "$1,244.60",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Travelers",
+    "status": "SUCCESS",
+    "premium": "$1,311.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Universal Property",
+    "status": "SUCCESS",
+    "premium": "$1,141.53",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Nationwide",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "Message1 PLT Error. (e9b7823f8064) Nationwide did not return a quote. Msg No. UP320.01 (e9b7823f8064) The company did not return a premium for this quote. (e9b7823f8064)"
+  }
+]

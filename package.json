@@ -1,0 +1,17 @@
+{
+  "name": "tia-automation-script",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright automation for TIA insurance quote workflows",
+ "scripts": {
+  "test:dev": "dotenv run -f .env.dev -- playwright test",
+  "test:prod": "dotenv run -f .env.prod -- playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^24.0.0",
+    "dotenv": "^18.0.5",
+    "typescript": "^5.9.3",
+    "xlsx": "0.18.5"
+  }
+}

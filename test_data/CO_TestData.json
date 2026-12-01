@@ -1,0 +1,79 @@
+{
+  "applicant": {
+    "firstName": "Paccore",
+    "lastName": "CO HOthree test",
+
+    "firstName2": "Paccore",
+    "lastName2": "CO HOfour test",
+
+    "firstName3": "Paccore",
+    "lastName3": "CO HOsix test"
+  },
+
+  "property": {
+    "address": "6597 Cross Bridge Cir, Castle Pines, CO 80108-9523, USA",
+    "squareFeet": "1500",
+    "currentMarketValue": "300000",
+    "presentAddress": "6597 Cross Bridge Cir, Castle Pines, CO 80108-9523, USA",
+    "roofAge": "1–5 years ago",
+    "noOfStories": "2",
+    "noOfBathrooms": "3",
+    "hasGarage": "None",
+
+    "address2": "5545 RACINE ST, DENVER, CO 80239-3625, USA",
+    "squareFeet2": "1500",
+    "currentMarketValue2": "300000",
+    "presentAddress2": "5545 RACINE ST, DENVER, CO 80239-3625, USA",
+    "roofAge2": "1–5 years ago",
+    "noOfStories2": "2",
+    "noOfBathrooms2": "3",
+    "hasGarage2": "None",
+
+    "address3": "1200 S REED WAY, LAKEWOOD, CO 80232, USA",
+    "squareFeet3": "1500",
+    "currentMarketValue3": "300000",
+    "presentAddress3": "1200 S REED WAY, LAKEWOOD, CO 80232, USA",
+    "roofAge3": "1–5 years ago",
+    "noOfStories3": "2",
+    "noOfBathrooms3": "3",
+    "hasGarage3": "None"
+  },
+
+  "customer": {
+    "email": "nagateja.m@paccore.com",
+    "phone": "9214891234",
+    "dateOfBirth": "01011998",
+    "gender": "Male",
+    "maritalStatus": "Single",
+
+    "email2": "testing@gmail.com",
+    "phone2": "9214891234",
+    "dateOfBirth2": "01011998",
+    "gender2": "Male",
+    "maritalStatus2": "Single",
+
+    "email3": "testing@gmail.com",
+    "phone3": "9214891234",
+    "dateOfBirth3": "01011998",
+    "gender3": "Male",
+    "maritalStatus3": "Single"
+  },
+
+  "Turborator": {
+    "username": "CalebAtchisonLive",
+    "password": "TheInsuranceAgency2026!",
+    "Indurstry": "Insurance",
+    "Education": "Masters Degree",
+    "Occupation": "Analyst",
+    "PriorInsurance": "ACUITY",
+    "County": "Douglas",
+    "City": "Castle Pines",
+
+    "County2": "Denver",
+    "City2": "Denver",
+    
+    "County3": "Jefferson",
+    "City3": "Lakewood"
+  }
+  
+}
