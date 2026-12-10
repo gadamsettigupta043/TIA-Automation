@@ -12,7 +12,7 @@ const { error } = dotenv.config({
   path: path.resolve(__dirname, `.env.${environment}`)
 });
 
-if (error) {
+if (error && !process.env.CI) {
   throw error;
 }
 
