@@ -1,0 +1,82 @@
+{
+  "applicant": {
+    "firstName": "Paccore",
+    "lastName": "NH HOthree test",
+
+    "firstName2": "Paccore",
+    "lastName2": "NH HOfour test",
+
+    "firstName3": "Paccore",
+    "lastName3": "NH HOsix test"
+  },
+
+  "property": {
+    "address": "245 Shore Dr, Laconia, NH 03246, USA",
+    "squareFeet": "1500",
+    "currentMarketValue": "300000",
+    "presentAddress": "245 Shore Dr, Laconia, NH 03246, USA",
+    "roofAge": "1–5 years ago",
+    "noOfStories": "2",
+    "noOfBathrooms": "3",
+    "hasGarage": "None",
+
+    "address2": "827 Main St, # 2, Fremont, NH 03044, USA",
+    "squareFeet2": "1500",
+    "currentMarketValue2": "300000",
+    "presentAddress2": "827 Main St, # 2, Fremont, NH 03044, USA",
+    "roofAge2": "1–5 years ago",
+    "noOfStories2": "2",
+    "noOfBathrooms2": "3",
+    "hasGarage2": "None",
+
+    "address3": "24 CRANBERRY WAY, MANCHESTER, NH 03109, USA",
+    "squareFeet3": "1500",
+    "currentMarketValue3": "300000",
+    "presentAddress3": "24 CRANBERRY WAY, MANCHESTER, NH 03109, USA",
+    "roofAge3": "1–5 years ago",
+    "noOfStories3": "2",
+    "noOfBathrooms3": "3",
+    "hasGarage3": "None"
+  },
+
+  "customer": {
+    "email": "testing@gmail.com",
+    "phone": "9214891234",
+    "dateOfBirth": "01011998",
+    "gender": "Male",
+    "maritalStatus": "Single",
+
+    "email2": "testing@gmail.com",
+    "phone2": "9214891234",
+    "dateOfBirth2": "01011998",
+    "gender2": "Male",
+    "maritalStatus2": "Single",
+
+    "email3": "testing@gmail.com",
+    "phone3": "9214891234",
+    "dateOfBirth3": "01011998",
+    "gender3": "Male",
+    "maritalStatus3": "Single"
+  },
+
+  "Turborator": {
+    "username": "CalebAtchisonLive",
+    "password": "TheInsuranceAgency2026!",
+    "Indurstry": "Insurance",
+    "Education": "Masters Degree",
+    "Occupation": "Analyst",
+    "PriorInsurance": "ACUITY",
+
+    "County": "Belknap County",
+    "City": "Laconia",
+
+    "County2": "Rockingham County",
+    "City2": "Fremont",
+
+    "County3": "Hillsborough County",
+    "City3": "Manchester"
+
+
+  }
+  
+}

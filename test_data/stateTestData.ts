@@ -23,6 +23,11 @@ import gaTestData from './GA_TestData.json';
 import orTestData from './OR_TestData.json';
 import nyTestData from './NY_TestData.json';
 import kyTestData from './KY_TestData.json';
+import idTestData from './ID_TestData.json';
+import utTestData from './UT_TestData.json';
+import deTestData from './DE_TestData.json';
+import nhTestData from './NH_TestData.json';
+import flTestData from './FL_TestData.json';
 
 const stateTestData = {
     NJ: njTestData,
@@ -46,9 +51,13 @@ const stateTestData = {
     GA: gaTestData,
     OR: orTestData,
     NY: nyTestData,
-    KY: kyTestData
+    KY: kyTestData,
+    ID: idTestData,
+    UT: utTestData,
+    DE: deTestData,
+    NH: nhTestData,
+    FL: flTestData
 
-   
 };
 
 type StateCode = keyof typeof stateTestData;

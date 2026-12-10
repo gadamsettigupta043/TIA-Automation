@@ -1,0 +1,38 @@
+[
+  {
+    "carrier": "Liberty Mutual",
+    "status": "SUCCESS",
+    "premium": "$807.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Nationwide",
+    "status": "SUCCESS",
+    "premium": "$456.91",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Stillwater",
+    "status": "SUCCESS",
+    "premium": "$537.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Travelers",
+    "status": "SUCCESS",
+    "premium": "$404.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Branch Financial",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "Condo owner policies are not written in this state by this carrier."
+  },
+  {
+    "carrier": "Foremost Agent360",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "Quote Number: Please enter your 7-character Foremost Signature producer code in the 'Username' field for Carrier Setup in the rater. For help contact Foremost at 800-255-0332 prompt 7. Cannot create an account"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "carrier": "Liberty Mutual",
+    "status": "SUCCESS",
+    "premium": "$847.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Mutual of Enumclaw Member's Best",
+    "status": "SUCCESS",
+    "premium": "$788.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Mutual of Enumclaw Traditional",
+    "status": "SUCCESS",
+    "premium": "$985.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Nationwide",
+    "status": "SUCCESS",
+    "premium": "$502.68",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Travelers",
+    "status": "SUCCESS",
+    "premium": "$679.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Stillwater",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "FNI0130 : Our records show the risk is unacceptable per the Company Exposure Management Plan and/or the distance to brush does not comply with the brush guidelines. For questions, Email:brushapproval@stillwater.com(-1)"
+  }
+]

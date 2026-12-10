@@ -1,0 +1,38 @@
+[
+  {
+    "carrier": "Liberty Mutual",
+    "status": "SUCCESS",
+    "premium": "$432.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Mutual of Enumclaw Member's Best",
+    "status": "SUCCESS",
+    "premium": "$611.06",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Mutual of Enumclaw Traditional",
+    "status": "SUCCESS",
+    "premium": "$804.04",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Nationwide",
+    "status": "SUCCESS",
+    "premium": "$900.76",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Stillwater",
+    "status": "SUCCESS",
+    "premium": "$877.42",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Travelers",
+    "status": "SUCCESS",
+    "premium": "$647.00",
+    "errorMessage": null
+  }
+]

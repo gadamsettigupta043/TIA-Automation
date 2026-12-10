@@ -1,0 +1,26 @@
+[
+  {
+    "carrier": "Travelers",
+    "status": "SUCCESS",
+    "premium": "$806.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Universal Property",
+    "status": "SUCCESS",
+    "premium": "$957.81",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Nationwide",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "Message1 PLT Error. (f39892fb20e8) Nationwide did not return a quote. Msg No. UP332.01 (f39892fb20e8) The company did not return a premium for this quote. (f39892fb20e8)"
+  },
+  {
+    "carrier": "Stillwater",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "FNI0124 : We are not currently accepting business in this area. We apologize for any inconvenience.(-1)"
+  }
+]
