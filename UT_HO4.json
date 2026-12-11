@@ -1,0 +1,38 @@
+[
+  {
+    "carrier": "Liberty Mutual",
+    "status": "SUCCESS",
+    "premium": "$239.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Nationwide",
+    "status": "SUCCESS",
+    "premium": "$225.55",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Stillwater",
+    "status": "SUCCESS",
+    "premium": "$120.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Travelers",
+    "status": "SUCCESS",
+    "premium": "$213.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Branch Financial",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "Tenant policies are not written in this state by this carrier."
+  },
+  {
+    "carrier": "Foremost Agent360",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "Quote Number: Please enter your 7-character Foremost Signature producer code in the 'Username' field for Carrier Setup in the rater. For help contact Foremost at 800-255-0332 prompt 7. Cannot create an account"
+  }
+]

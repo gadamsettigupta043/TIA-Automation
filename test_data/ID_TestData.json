@@ -1,0 +1,82 @@
+{
+  "applicant": {
+    "firstName": "Paccore",
+    "lastName": "ID HOthree test",
+
+    "firstName2": "Paccore",
+    "lastName2": "ID HOfour test",
+
+    "firstName3": "Paccore",
+    "lastName3": "ID HOsix test"
+  },
+
+  "property": {
+    "address": "425 W Winnipeg St, Meridian, ID 83642, USA",
+    "squareFeet": "1500",
+    "currentMarketValue": "300000",
+    "presentAddress": "425 W Winnipeg St, Meridian, ID 83642, USA",
+    "roofAge": "1–5 years ago",
+    "noOfStories": "2",
+    "noOfBathrooms": "3",
+    "hasGarage": "None",
+
+    "address2": "3010 Ammon Rd #3, Idaho Falls, ID 83406, USA",
+    "squareFeet2": "1500",
+    "currentMarketValue2": "300000",
+    "presentAddress2": "3010 Ammon Rd #3, Idaho Falls, ID 83406, USA",
+    "roofAge2": "1–5 years ago",
+    "noOfStories2": "2",
+    "noOfBathrooms2": "3",
+    "hasGarage2": "None",
+
+    "address3": "1675 S Annett St, Boise, ID 83705, USA",
+    "squareFeet3": "1500",
+    "currentMarketValue3": "300000",
+    "presentAddress3": "1675 S Annett St, Boise, ID 83705, USA",
+    "roofAge3": "1–5 years ago",
+    "noOfStories3": "2",
+    "noOfBathrooms3": "3",
+    "hasGarage3": "None"
+  },
+
+  "customer": {
+    "email": "testing@gmail.com",
+    "phone": "9214891234",
+    "dateOfBirth": "01011998",
+    "gender": "Male",
+    "maritalStatus": "Single",
+
+    "email2": "testing@gmail.com",
+    "phone2": "9214891234",
+    "dateOfBirth2": "01011998",
+    "gender2": "Male",
+    "maritalStatus2": "Single",
+
+    "email3": "testing@gmail.com",
+    "phone3": "9214891234",
+    "dateOfBirth3": "01011998",
+    "gender3": "Male",
+    "maritalStatus3": "Single"
+  },
+
+  "Turborator": {
+    "username": "CalebAtchisonLive",
+    "password": "TheInsuranceAgency2026!",
+    "Indurstry": "Insurance",
+    "Education": "Masters Degree",
+    "Occupation": "Analyst",
+    "PriorInsurance": "ACUITY",
+
+    "County": "Canyon County",
+    "City": "Nampa",
+
+    "County2": "Bonneville County",
+    "City2": "Idaho Falls",
+
+    "County3": "Ada County",
+    "City3": "Boise"
+
+
+  }
+  
+}

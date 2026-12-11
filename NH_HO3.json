@@ -1,0 +1,32 @@
+[
+  {
+    "carrier": "Liberty Mutual",
+    "status": "SUCCESS",
+    "premium": "$1,362.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Nationwide",
+    "status": "SUCCESS",
+    "premium": "$2,817.36",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Stillwater",
+    "status": "SUCCESS",
+    "premium": "$1,388.15",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Travelers",
+    "status": "SUCCESS",
+    "premium": "$1,959.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Universal Property",
+    "status": "SUCCESS",
+    "premium": "$1,489.52",
+    "errorMessage": null
+  }
+]

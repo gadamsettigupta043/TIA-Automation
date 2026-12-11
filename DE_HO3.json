@@ -1,0 +1,26 @@
+[
+  {
+    "carrier": "Travelers",
+    "status": "SUCCESS",
+    "premium": "$4,744.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Universal Property",
+    "status": "SUCCESS",
+    "premium": "$5,544.51",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Nationwide",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "Message1 PLT Error. (e74c0a3fd9c3) Nationwide did not return a quote. Msg No. UP320.01 (e74c0a3fd9c3) The company did not return a premium for this quote. (e74c0a3fd9c3)"
+  },
+  {
+    "carrier": "Stillwater",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "SMF1067 : Based on the risk characteristics that were provided, underwriting approval is required. Please send the request to underwriting@stillwater.com(-1)"
+  }
+]

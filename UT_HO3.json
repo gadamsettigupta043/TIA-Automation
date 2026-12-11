@@ -1,0 +1,38 @@
+[
+  {
+    "carrier": "Branch Financial",
+    "status": "SUCCESS",
+    "premium": "$820.05",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Liberty Mutual",
+    "status": "SUCCESS",
+    "premium": "$580.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Travelers",
+    "status": "SUCCESS",
+    "premium": "$753.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Foremost Agent360",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "Quote Number: Please enter your 7-character Foremost Signature producer code in the 'Username' field for Carrier Setup in the rater. For help contact Foremost at 800-255-0332 prompt 7. Cannot create an account"
+  },
+  {
+    "carrier": "Nationwide",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "Message1 PLT Error. (31282865d000) Nationwide did not return a quote. Msg No. P0767 (31282865d000) The company did not return a premium for this quote. (31282865d000)"
+  },
+  {
+    "carrier": "Stillwater",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "FNI0246 : We are unable to verify the address.(-1)"
+  }
+]

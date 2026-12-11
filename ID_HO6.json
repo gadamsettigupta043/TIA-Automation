@@ -1,0 +1,38 @@
+[
+  {
+    "carrier": "Mutual of Enumclaw Member's Best",
+    "status": "SUCCESS",
+    "premium": "$459.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Mutual of Enumclaw Traditional",
+    "status": "SUCCESS",
+    "premium": "$899.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Nationwide",
+    "status": "SUCCESS",
+    "premium": "$671.53",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Stillwater",
+    "status": "SUCCESS",
+    "premium": "$977.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Travelers",
+    "status": "SUCCESS",
+    "premium": "$630.00",
+    "errorMessage": null
+  },
+  {
+    "carrier": "Liberty Mutual                       Carrier requires additional underwriting.     Bridge to continue.",
+    "status": "ERROR",
+    "premium": null,
+    "errorMessage": "After careful consideration we have concluded that we are not able to offer you insurance at this time. While we regret this decision it is necessary for the following reason: Dwelling Age and Credit Score.(229)(-1)"
+  }
+]
