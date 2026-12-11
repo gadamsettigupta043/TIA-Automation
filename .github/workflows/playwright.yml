@@ -19,7 +19,7 @@ jobs:
       run: npx playwright install --with-deps
     - name: Run Playwright tests
       env:
-        APPLICATION_URL: ${{ vars.APPLICATION_URL }}
+        APPLICATION_URL: ${{ vars.APPLICATION_URL || 'https://uat.theinsuranceagency.us/' }}
       run: npx playwright test
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() }}
